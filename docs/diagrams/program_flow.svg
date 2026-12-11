@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="840" viewBox="0 0 960 840">
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b5d8a"/></marker>
+<marker id="diamond" viewBox="0 0 14 10" refX="0" refY="5" markerWidth="14" markerHeight="10" orient="auto"><path d="M0,5 L7,0 L14,5 L7,10 z" fill="#2b5d8a"/></marker>
+</defs>
+<rect width="960" height="840" fill="white"/>
+<text x="450" y="34" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#123">Program Flow - main.py</text>
+<rect x="350.0" y="60.0" width="200" height="40" rx="20.0" fill="#d9f2dd" stroke="#2d7a3a" stroke-width="1.6"/>
+<text x="450" y="85.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#222">Start: python3 main.py</text>
+<rect x="285.0" y="132.0" width="330" height="56" rx="8" fill="#dbe8f6" stroke="#2b5d8a" stroke-width="1.6"/>
+<text x="450" y="156.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#222">RestaurantApp()</text>
+<text x="450" y="173.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#222">set up default menu, tables &amp; sales list</text>
+<rect x="310.0" y="228.0" width="280" height="44" rx="8" fill="#dbe8f6" stroke="#2b5d8a" stroke-width="1.6"/>
+<text x="450" y="255.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#222">Show MAIN MENU (0-9)</text>
+<rect x="295.0" y="305.0" width="310" height="50" rx="8" fill="#dbe8f6" stroke="#2b5d8a" stroke-width="1.6"/>
+<text x="450" y="326.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#222">get_int()</text>
+<text x="450" y="343.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#222">repeat until a valid number</text>
+<path d="M450,390.0 L540.0,430 L450,470.0 L360.0,430 z" fill="#fff3cd" stroke="#b58900" stroke-width="1.6"/>
+<text x="450" y="435.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#222">Choice = 0?</text>
+<rect x="270.0" y="528.0" width="360" height="64" rx="8" fill="#dbe8f6" stroke="#2b5d8a" stroke-width="1.6"/>
+<text x="450" y="556.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#222">try: run the chosen option</text>
+<text x="450" y="573.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#222">view menu, seat guests, order, bill ...</text>
+<path d="M450,630.0 L540.0,670 L450,710.0 L360.0,670 z" fill="#fff3cd" stroke="#b58900" stroke-width="1.6"/>
+<text x="450" y="675.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#222">Error?</text>
+<rect x="270.0" y="755.0" width="360" height="50" rx="8" fill="#fde2e2" stroke="#2b5d8a" stroke-width="1.6"/>
+<text x="450" y="776.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#222">except RestaurantError:</text>
+<text x="450" y="793.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#222">print("Error: ...") - no crash</text>
+<path d="M760,390.0 L860.0,430 L760,470.0 L660.0,430 z" fill="#fff3cd" stroke="#b58900" stroke-width="1.6"/>
+<text x="760" y="435.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#222">Unpaid tables?</text>
+<rect x="660.0" y="535.0" width="200" height="50" rx="8" fill="#dbe8f6" stroke="#2b5d8a" stroke-width="1.6"/>
+<text x="760" y="565.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#222">Ask: exit anyway?</text>
+<rect x="660.0" y="645.0" width="200" height="50" rx="8" fill="#dbe8f6" stroke="#2b5d8a" stroke-width="1.6"/>
+<text x="760" y="666.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#222">Print Goodbye!</text>
+<text x="760" y="683.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#222">break out of loop</text>
+<rect x="700.0" y="750.0" width="120" height="40" rx="20.0" fill="#d9f2dd" stroke="#2d7a3a" stroke-width="1.6"/>
+<text x="760" y="775.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#222">End</text>
+<path d="M450,100 L450,132" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M450,188 L450,228" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M450,272 L450,305" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M450,355 L450,390" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M450,470 L450,528" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="462" y="505" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" font-style="normal" text-anchor="start" fill="#7a3b00">No</text>
+<path d="M450,592 L450,630" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M450,710 L450,755" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="462" y="738" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" font-style="normal" text-anchor="start" fill="#7a3b00">Yes</text>
+<path d="M360,670 L150,670 L150,250 L310,250" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="300" y="662" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" font-style="normal" text-anchor="middle" fill="#7a3b00">No</text>
+<path d="M270,780 L150,780 L150,670" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="140" y="460" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" font-style="normal" text-anchor="end" fill="#7a3b00">loop back</text>
+<path d="M540,430 L660,430" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="585" y="422" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" font-style="normal" text-anchor="middle" fill="#7a3b00">Yes</text>
+<path d="M760,470 L760,535" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="772" y="505" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" font-style="normal" text-anchor="start" fill="#7a3b00">Yes</text>
+<path d="M860,430 L890,430 L890,670 L860,670" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="900" y="550" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" font-style="normal" text-anchor="start" fill="#7a3b00">No</text>
+<path d="M760,585 L760,645" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="772" y="620" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" font-style="normal" text-anchor="start" fill="#7a3b00">Yes</text>
+<path d="M660,560 L645,560 L645,250 L590,250" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="652" y="300" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" font-style="normal" text-anchor="start" fill="#7a3b00">No</text>
+<path d="M760,695 L760,750" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+</svg>

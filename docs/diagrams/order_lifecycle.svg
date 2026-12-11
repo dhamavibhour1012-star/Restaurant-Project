@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="430" viewBox="0 0 1120 430">
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b5d8a"/></marker>
+<marker id="diamond" viewBox="0 0 14 10" refX="0" refY="5" markerWidth="14" markerHeight="10" orient="auto"><path d="M0,5 L7,0 L14,5 L7,10 z" fill="#2b5d8a"/></marker>
+</defs>
+<rect width="1120" height="430" fill="white"/>
+<text x="560" y="34" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#123">Order Lifecycle - from free table to paid bill</text>
+<rect x="20.0" y="88.0" width="160" height="84" rx="42.0" fill="#d9f2dd" stroke="#2d7a3a" stroke-width="1.6"/>
+<text x="100" y="126.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#222">Table is free</text>
+<text x="100" y="143.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#222">Table.guests = 0</text>
+<rect x="210.0" y="88.0" width="180" height="84" rx="8" fill="#dbe8f6" stroke="#2b5d8a" stroke-width="1.6"/>
+<text x="300" y="118.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#222">Seat guests</text>
+<text x="300" y="135.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#222">Option 4</text>
+<text x="300" y="152.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#222">new Order (open)</text>
+<rect x="430.0" y="88.0" width="180" height="84" rx="8" fill="#dbe8f6" stroke="#2b5d8a" stroke-width="1.6"/>
+<text x="520" y="118.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#222">Add / remove items</text>
+<text x="520" y="135.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#222">Option 5</text>
+<text x="520" y="152.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#222">Order.add_item()</text>
+<rect x="660.0" y="88.0" width="180" height="84" rx="8" fill="#dbe8f6" stroke="#2b5d8a" stroke-width="1.6"/>
+<text x="750" y="109.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#222">Print bill</text>
+<text x="750" y="126.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#222">Option 7</text>
+<text x="750" y="143.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#222">Bill: discount,</text>
+<text x="750" y="160.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#222">VAT, service</text>
+<path d="M990,85.0 L1060.0,130 L990,175.0 L920.0,130 z" fill="#fff3cd" stroke="#b58900" stroke-width="1.6"/>
+<text x="990" y="135.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#222">Paid?</text>
+<path d="M180,130 L210,130" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M390,130 L430,130" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M610,130 L660,130" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M840,130 L920,130" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M990,85 L990,60 L520,60 L520,88" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="760" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" font-style="normal" text-anchor="middle" fill="#7a3b00">No - order stays open</text>
+<path d="M990,175 L990,250" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="1002" y="205" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" font-style="normal" text-anchor="start" fill="#7a3b00">Yes</text>
+<rect x="880.0" y="255.0" width="220" height="70" rx="8" fill="#dbe8f6" stroke="#2b5d8a" stroke-width="1.6"/>
+<text x="990" y="286.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#222">order.mark_paid()</text>
+<text x="990" y="303.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#222">status = "paid" (locked)</text>
+<path d="M880,290 L770,290" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M595.0,255.0 h170 v62 q-42.5,12 -85.0,0 t-85.0,0 z" fill="#f1e6ff" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="680" y="286.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#222">sales_log.txt</text>
+<text x="680" y="303.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#222">append bill summary</text>
+<path d="M595,290 L490,290" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M315.0,255.0 h170 v62 q-42.5,12 -85.0,0 t-85.0,0 z" fill="#f1e6ff" stroke="#6b3fa0" stroke-width="1.6"/>
+<text x="400" y="286.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#222">receipts/</text>
+<text x="400" y="303.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#222">receipt_N.txt</text>
+<path d="M315,290 L210,290" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="35.0" y="255.0" width="170" height="70" rx="8" fill="#dbe8f6" stroke="#2b5d8a" stroke-width="1.6"/>
+<text x="120" y="286.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#222">table.clear()</text>
+<text x="120" y="303.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#222">table is free again</text>
+<path d="M100,255 L100,172" fill="none" stroke="#2b5d8a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="560" y="380" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#555">Rules enforced along the way: sold-out dishes are refused, a group cannot be bigger than the table,</text>
+<text x="560" y="400" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#555">the discount must be 0-50%, and a paid order cannot be changed (RestaurantError).</text>
+</svg>
